@@ -4,4 +4,4 @@ Welcome to the pa-wildflower-selector wiki!
 
 [PA wildflower example app](https://pa-wildflower-selector.boutell.dev/)
 
-[Research Data Analysis](https://docs.google.com/document/d/1iJnHXFsBfNXmvNk95NHQikaNeze8XezKYArCziRfMOk/edit?usp=sharing)
+[Survey data analysis report](https://docs.google.com/document/d/1iJnHXFsBfNXmvNk95NHQikaNeze8XezKYArCziRfMOk/edit?usp=sharing)
