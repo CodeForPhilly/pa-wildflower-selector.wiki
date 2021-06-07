@@ -5,3 +5,6 @@ Welcome to the pa-wildflower-selector wiki!
 [PA wildflower searchable image repository](https://pa-wildflower-selector.boutell.dev/)
 
 [Survey data analysis report](https://docs.google.com/document/d/1iJnHXFsBfNXmvNk95NHQikaNeze8XezKYArCziRfMOk/edit?usp=sharing)
+
+[FigJam Brainstorming Page](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Brainstorming-page-In-Figjam)
+
