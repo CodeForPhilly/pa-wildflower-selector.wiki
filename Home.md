@@ -6,6 +6,8 @@ Welcome to the pa-wildflower-selector wiki!
 
 [Survey data analysis report](https://docs.google.com/document/d/1iJnHXFsBfNXmvNk95NHQikaNeze8XezKYArCziRfMOk/edit?usp=sharing)
 
-[FigJam Brainstorming Page](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Brainstorming-page-In-Figjam)
+[FigJam Brainstorming Page (User flows, screenshots, persona brainstorming)](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Brainstorming-page-In-Figjam)
 
 [Figma Persona Page](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Personas)
+
+[Meeting Notes in Notion](https://www.notion.so/170332ca05414a31802d360f04614340?v=4348fdfe04924f80b3e97c34089bd63a)
