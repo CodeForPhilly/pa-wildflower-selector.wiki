@@ -8,3 +8,4 @@ Welcome to the pa-wildflower-selector wiki!
 
 [FigJam Brainstorming Page](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Brainstorming-page-In-Figjam)
 
+[Figma Persona Page](https://github.com/CodeForPhilly/pa-wildflower-selector/wiki/Personas)
