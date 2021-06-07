@@ -1,5 +1,7 @@
 Welcome to the pa-wildflower-selector wiki!
 
+[The public google spreadsheet of all Zach's data!!!](https://docs.google.com/spreadsheets/d/1R_zhN3GUxhDEMlGFMhcPB_gAoaE9IoyWi10I_nM9f3o/edit#gid=338151837)
+
 [PA Wildflower Tableau](https://public.tableau.com/app/profile/zach3504/viz/PAWildflowerLookup/PANativePlantView)
 
 [PA wildflower searchable image repository](https://pa-wildflower-selector.boutell.dev/)
