@@ -14,4 +14,4 @@ Welcome to the pa-wildflower-selector wiki!
 
 [Meeting Notes in Notion](https://www.notion.so/170332ca05414a31802d360f04614340?v=4348fdfe04924f80b3e97c34089bd63a)
 
-[Figma file with wireframing work on filters] (https://www.figma.com/file/fNOCL0MypfEeaJ50cDqwS5/PA-Wildflower-Personas-1.0-05.28.2021?node-id=84%3A102)
+[Figma file with Wireframing work on Filters](https://www.figma.com/file/fNOCL0MypfEeaJ50cDqwS5/PA-Wildflower-Personas-1.0-05.28.2021?node-id=84%3A102)
