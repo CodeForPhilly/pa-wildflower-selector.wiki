@@ -17,3 +17,7 @@ Welcome to the pa-wildflower-selector wiki!
 [List of Functionality ](https://www.notion.so/List-of-functionalities-for-MVP-a2ebcef4f42c4b3cb9aa3cacdb2bdfea)
 
 [Figma file with Wireframing work on Filters](https://www.figma.com/file/fNOCL0MypfEeaJ50cDqwS5/PA-Wildflower-Personas-1.0-05.28.2021?node-id=84%3A102)
+
+[User test participant emails - First Round testing ](https://docs.google.com/spreadsheets/d/1ZJNqGk6SSwskhliQtTy-jLzomCjIKAILbImTkhnRJZI/edit?usp=sharing)
+
+[Google sheet of the places to post - ](https://docs.google.com/spreadsheets/d/1u9TNfF0y4z2CsmDMME85oNY4J7LlwICq-0IFDgi1wog/edit#gid=0)
